@@ -2,6 +2,12 @@
 
 **简体中文** | [English](README_EN.md)
 
+> **Fork 定制说明（基于上游 [`Mangi-11/Eta`](https://github.com/Mangi-11/Eta)）**
+>
+> 本仓库为个人维护定制分支，在保留上游核心功能与非商业协议的前提下，新增以下适配提交：
+> - **ColorOS 16 小布 Hook 修复**（`5bed00b`）：修复 ColorOS 16 下小布因 `current-agent` 签名漂移导致 Hook 跳过安装的问题。
+> - **唤醒词过滤开关**（`31a1b58`）：在小布 / 小爱兼容入口中新增「唤醒词开头时不使用自定义模型」功能。
+
 <p><a href="https://github.com/Mangi-11/Eta/releases"><img src="https://img.shields.io/github/downloads/Mangi-11/Eta/total?logo=github&amp;label=%E4%B8%8B%E8%BD%BD%E9%87%8F&amp;color=1677FF" alt="GitHub Releases 累计下载量"></a> <img src="https://img.shields.io/badge/minSdk-34-3DDC84?logo=android&amp;logoColor=white" alt="minSdk 34"> <img src="https://img.shields.io/badge/Kotlin-2.4.10-7F52FF?logo=kotlin&amp;logoColor=white" alt="Kotlin 2.4.10"> <img src="https://img.shields.io/badge/AGP-9.3.2-3DDC84?logo=android&amp;logoColor=white" alt="AGP 9.3.2"> <img src="https://img.shields.io/badge/Assistant%20Integrations-ColorOS%20%26%20HyperOS-1677FF" alt="Assistant integrations for ColorOS and HyperOS"></p>
 
 **面向 Android 的第三方系统级 AI 助手**

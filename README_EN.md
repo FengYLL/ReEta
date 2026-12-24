@@ -2,6 +2,12 @@
 
 [简体中文](README.md) | **English**
 
+> **Fork Notes (based on upstream [`Mangi-11/Eta`](https://github.com/Mangi-11/Eta))**
+>
+> This personal fork keeps upstream core functionality and licensing intact and adds the following adaptations:
+> - **ColorOS 16 Breeno hook fix** (`5bed00b`): fixed hook installation being skipped on ColorOS 16 due to `current-agent` signature drift.
+> - **Wake-word bypass toggle** (`31a1b58`): added an option in Breeno / Super XiaoAI compatibility entry points to skip custom models when prompts start with a wake word.
+
 <p><a href="https://github.com/Mangi-11/Eta/releases"><img src="https://img.shields.io/github/downloads/Mangi-11/Eta/total?logo=github&amp;label=Downloads&amp;color=1677FF" alt="Total GitHub Releases downloads"></a> <img src="https://img.shields.io/badge/minSdk-34-3DDC84?logo=android&amp;logoColor=white" alt="minSdk 34"> <img src="https://img.shields.io/badge/Kotlin-2.4.10-7F52FF?logo=kotlin&amp;logoColor=white" alt="Kotlin 2.4.10"> <img src="https://img.shields.io/badge/AGP-9.3.2-3DDC84?logo=android&amp;logoColor=white" alt="AGP 9.3.2"> <img src="https://img.shields.io/badge/Assistant%20Integrations-ColorOS%20%26%20HyperOS-1677FF" alt="Assistant integrations for ColorOS and HyperOS"></p>
 
 **A third-party, system-level AI assistant for Android**
@@ -41,7 +47,7 @@ More screenshots: chat, system tools, and settings
 
 ### Execution tools
 
-- **Direct system API calls:** use Android APIs and system intents to set alarms, control media, adjust volume, and read device status without navigating through app screens.
+- **Direct system API calls:** use Android APIs and system intents to set alarms, control media playback, adjust volume, and read device status without navigating through app screens.
 - **GUI Agent:** combine the accessibility UI tree, element targeting, and screenshots taken as needed to tap, scroll, and type. An overlay shows execution status, and you can stop or take over.
 - **Built-in browser:** load JavaScript pages in a WebView, extract readable content, interact with the DOM, and capture screenshots. You can open the same browser session to take control.
 - **Terminal and files:** use Android `user`/`root` shells, Alpine or Debian Linux, file operations, and scripts, with support for persistent sessions, asynchronous commands, and daemon tasks.
